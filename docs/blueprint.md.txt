@@ -1,0 +1,18 @@
+# **App Name**: AirCargo
+
+## Core Features:
+
+- Get Route: Display all direct flights on the selected date between two IATA airport codes. Show at least one valid one-transit route, with a second leg on the same or the next day.
+- Create Booking: Show a form that captures booking details. Auto-generate a ref_id for the booking and default its status to BOOKED.
+- Booking Search and Details: Displays a Booking detail panel. The panel shows the booking's current status and a timeline of events. Additionally, the panel includes a flight route visualization.
+- Cancel Booking: Mark a booking as CANCELLED, if its current status is not ARRIVED.
+
+## Style Guidelines:
+
+- Primary color: A vivid blue (#29ABE2) reminiscent of air travel, promoting a sense of trust and efficiency.
+- Background color: Light gray (#F0F0F0) to provide a clean and professional backdrop, ensuring readability and focus.
+- Accent color: A contrasting orange (#FF8C00) used strategically for calls to action, drawing attention to interactive elements.
+- Font: 'Inter', a grotesque-style sans-serif known for its modern and neutral appearance, suitable for both headlines and body text.
+- Use modern, minimalist icons to represent different flight statuses and actions.
+- A clean, intuitive layout optimized for both desktop and mobile viewing, ensuring accessibility and ease of navigation.
+- Use subtle transitions and animations to provide feedback and enhance the user experience.
